@@ -7,6 +7,10 @@ export const router = createBrowserRouter(
       path: '/',
       element: <InventoryPage />,
     },
+    {
+      path: '*',
+      element: <div style={{ padding: 24 }}>Page not found</div>,
+    },
   ],
   {
     basename: '/inventory-tracker',
